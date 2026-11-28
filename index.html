@@ -5,7 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
 
     <title>প্রিমিয়াম ডিজিটাল প্রোডাক্ট কালেকশন | TECHNOGRAPHY BD</title>
-
     <meta name="description" content="আপনার ফেসবুক পেজ ও ইউটিউব চ্যানেল ভাইরাল করার জন্য প্রিমিয়াম AI Reels, কোর্স ও ডিজিটাল কালেকশন।">
 
     <!-- Google tag (gtag.js) -->
@@ -16,22 +15,17 @@
       gtag('js', new Date());
     </script>
 
-    <!-- Google Search Console Verification Tag -->
     <meta name="google-site-verification" content="N-N8aWQyFWHWHsNQJMsUs7M9xLbCVrnqOPKGumGeOPI" />
 
-    <!-- Google Search & Browser Favicon (images ফোল্ডারের লোগো পাথ) -->
     <link rel="icon" type="image/png" sizes="32x32" href="images/logo.png">
     <link rel="icon" type="image/png" sizes="192x192" href="images/logo.png">
     <link rel="apple-touch-icon" href="images/logo.png">
     <link rel="shortcut icon" href="images/logo.png" type="image/png">
-
-    <!-- Canonical URL -->
     <link rel="canonical" href="https://technographybd.xyz/">
 
-    <link rel="preconnect" href="https://www.youtube.com">
-
-    <!-- প্রথম ব্যানার ইমেজ প্রি-লোড -->
-    <link rel="preload" as="image" href="images/product1.webp" fetchpriority="high">
+    <!-- Preloads -->
+    <link rel="preload" as="image" href="images/phantyx-banner-sq.jpg" fetchpriority="high">
+    <link rel="preload" as="image" href="images/product1.webp">
 
     <!-- Meta Pixel Code -->
     <script>
@@ -46,7 +40,7 @@
     fbq('init', '1913791776249045');
     fbq('track', 'PageView');
     </script>
-    <!-- End Meta Pixel Code -->
+    <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1913791776249045&ev=PageView&noscript=1" /></noscript>
 
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -62,18 +56,6 @@
             padding: 0;
         }
 
-        *, ::before, ::after {
-            box-sizing: border-box;
-        }
-
-        img {
-            image-rendering: -webkit-optimize-contrast;
-            image-rendering: crisp-edges;
-            max-width: 100%;
-            height: auto;
-        }
-
-        /* আকর্ষণীয় ৩ডি ও গ্রেডিয়েন্ট ব্র্যান্ড টাইটেল */
         .brand-logo-text {
             font-size: 1.35rem;
             letter-spacing: 0.03em;
@@ -102,15 +84,26 @@
             }
         }
 
-        /* লাল ৩ডি টাইমার নাম্বার */
+        .app-hero-card {
+            background: linear-gradient(135deg, #070d1f 0%, #0f172a 60%, #1e1b4b 100%);
+            border: 2px solid #06b6d4;
+            box-shadow: 0 15px 35px -5px rgba(6, 182, 212, 0.28);
+        }
+
+        .app-dl-btn {
+            background: linear-gradient(135deg, #06b6d4 0%, #2563eb 100%);
+            box-shadow: 0 4px 15px rgba(6, 182, 212, 0.45);
+            transition: all 0.2s ease;
+        }
+        .app-dl-btn:hover {
+            transform: translateY(-2px);
+            filter: brightness(1.08);
+        }
+
         .text-3d-red {
             color: #dc2626 !important;
             font-weight: 900 !important;
-            text-shadow: 
-                0 1px 0 #b91c1c,
-                0 2px 0 #991b1b,
-                0 3px 0 #7f1d1d,
-                0 4px 6px rgba(220, 38, 38, 0.35);
+            text-shadow: 0 1px 0 #b91c1c, 0 2px 0 #991b1b, 0 3px 0 #7f1d1d, 0 4px 6px rgba(220, 38, 38, 0.35);
         }
         
         .box-3d {
@@ -191,7 +184,6 @@
             font-size: 15px !important;
         }
 
-        /* ফ্লোটিং যোগাযোগ বাটন */
         .floating-contact-bar {
             position: fixed;
             right: 6px;
@@ -237,7 +229,6 @@
             background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
         }
 
-        /* মেসেঞ্জারের অফিশিয়াল ব্র্যান্ড গ্রেডিয়েন্ট */
         .contact-btn-msg {
             background: linear-gradient(135deg, #00B2FF 0%, #006AFF 50%, #A033FF 100%);
         }
@@ -267,7 +258,6 @@
 
 <body class="text-slate-900 font-sans antialiased">
 
-    <!-- স্মার্ট অটো-হাইড ফ্লোটিং যোগাযোগ সাইডবার (সরাসরি মেসেঞ্জার অ্যাপ খোলার ফাংশনসহ) -->
     <aside id="floatingContactBar" class="floating-contact-bar">
         <a href="https://wa.me/8801871337792?text=হ্যালো,%20আমি%20Technography%20ওয়েবসাইট%20থেকে%20যোগাযোগ%20করছি."
            target="_blank"
@@ -277,7 +267,6 @@
             <i class="fa-brands fa-whatsapp"></i>
         </a>
 
-        <!-- সরাসরি মেসেঞ্জার অ্যাপ ওপেন করার বাটন -->
         <button onclick="openMessengerApp()"
            title="Messenger অ্যাপে সরাসরি কথা বলুন"
            class="contact-btn contact-btn-msg">
@@ -285,7 +274,7 @@
         </button>
     </aside>
 
-    <!-- সাইডবার ব্যাকড্রপ ও ড্রয়ার -->
+    <!-- সাইডবার মেনু -->
     <div id="sideMenuBackdrop" onclick="closeSideMenu()" class="fixed inset-0 bg-slate-900/40 backdrop-blur-sm z-50 hidden opacity-0"></div>
     <aside id="mobileSideMenu" class="fixed top-0 right-0 h-full w-80 max-w-[85vw] bg-white border-l border-slate-200 z-50 p-5 overflow-y-auto transform translate-x-full shadow-2xl flex flex-col justify-between">
         <div>
@@ -300,6 +289,17 @@
             </div>
 
             <div class="space-y-1.5">
+                <!-- PHANTYX AI App -->
+                <a href="phantyx-ai.html" class="flex items-center gap-3 p-3 rounded-xl bg-gradient-to-r from-cyan-50 to-blue-50 border border-cyan-200 transition group mb-2">
+                    <img src="images/phantyx-logo.png" alt="PHANTYX AI" class="w-9 h-9 rounded-lg border border-cyan-500/20 shadow">
+                    <div>
+                        <div class="text-xs font-black text-cyan-800 flex items-center gap-1">
+                            PHANTYX AI App <span class="bg-amber-500 text-white text-[9px] px-1.5 py-0.2 rounded">FREE</span>
+                        </div>
+                        <div class="text-[10px] text-slate-600 font-semibold">AI Copyright-Free Video Tool</div>
+                    </div>
+                </a>
+
                 <div class="text-[11px] font-bold text-slate-400 uppercase tracking-wider px-2 py-1">ফ্রি এআই টুলস</div>
                 
                 <a href="ai-image-generator.html" class="flex items-center gap-3 p-2.5 rounded-xl hover:bg-slate-50 transition group">
@@ -381,7 +381,7 @@
         </div>
     </aside>
 
-    <!-- হেডার (সম্পূর্ণ স্পষ্ট ও সুবিন্যস্ত ব্র্যান্ডিং) -->
+    <!-- হেডার -->
     <header class="sticky top-0 z-30 backdrop-blur-xl bg-white/95 border-b border-slate-200 shadow-sm">
         <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
             
@@ -392,14 +392,56 @@
                 </span>
             </a>
 
-            <!-- শুধুমাত্র থ্রি-ডট মেনু বাটন রাখা হলো -->
-            <button onclick="openSideMenu()" title="মেনু ওপেন করুন" class="w-10 h-10 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 flex items-center justify-center text-lg transition active:scale-95 flex-shrink-0">
-                <i class="fa-solid fa-ellipsis-vertical"></i>
-            </button>
+            <div class="flex items-center gap-2">
+                <a href="phantyx-ai.html" class="inline-flex items-center gap-1.5 bg-gradient-to-r from-cyan-600 to-blue-600 text-white font-black text-[11px] sm:text-xs px-3 py-2 rounded-xl shadow hover:opacity-95 transition">
+                    <img src="images/phantyx-logo.png" alt="PHANTYX AI" class="w-4 h-4 rounded-sm">
+                    <span>Free AI App</span>
+                </a>
+
+                <button onclick="openSideMenu()" title="মেনু ওপেন করুন" class="w-10 h-10 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 flex items-center justify-center text-lg transition active:scale-95 flex-shrink-0">
+                    <i class="fa-solid fa-ellipsis-vertical"></i>
+                </button>
+            </div>
         </div>
     </header>
 
-    <main class="w-full max-w-5xl mx-auto px-3 sm:px-4 pt-6 pb-12 text-center">
+    <main class="w-full max-w-5xl mx-auto px-3 sm:px-4 pt-5 pb-12 text-center">
+
+        <!-- সবার উপরে: PHANTYX AI অ্যাপ ব্যানার সেকশন -->
+        <section class="app-hero-card rounded-3xl p-4 sm:p-7 mb-8 text-white relative overflow-hidden">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-amber-500/20 border border-amber-400/50 text-amber-300 text-[11px] sm:text-xs font-black mb-3">
+                <span class="bg-amber-500 text-slate-950 px-2 py-0.5 rounded-full">PAID APP FREE</span>
+                <span>AI Copyright-Free Video Tool</span>
+            </div>
+
+            <div class="flex items-center justify-center gap-2.5 sm:gap-3 mb-2">
+                <img src="images/phantyx-logo.png" alt="PHANTYX AI Eye Logo" class="w-10 h-10 sm:w-12 sm:h-12 rounded-xl border border-cyan-500/30">
+                <h1 class="text-lg sm:text-2xl font-black text-white leading-snug">
+                    PHANTYX AI — যেকোনো শর্ট ভিডিও ১ ক্লিকেই কপিরাইট-ফ্রি করুন!
+                </h1>
+            </div>
+            
+            <p class="text-slate-300 text-xs sm:text-sm max-w-2xl mx-auto mb-4 leading-relaxed">
+                YouTube Shorts, Facebook Reels ও TikTok-এর ভিডিও কপিরাইট ও রিইউজড কনটেন্ট মুক্ত করে মনিটাইজেশন উপযোগী করার প্রিমিয়াম AI অ্যাপ এখন সম্পূর্ণ ফ্রি!
+            </p>
+
+            <!-- ব্যানার ইমেজ (1:1 স্কয়ার ব্যানার) -->
+            <a href="phantyx-ai.html" class="block max-w-md mx-auto mb-5 rounded-2xl overflow-hidden border border-cyan-400/40 shadow-xl hover:scale-[1.01] transition">
+                <img src="images/phantyx-banner-sq.jpg" alt="PHANTYX AI - AI Copyright Free Video Tool" loading="eager" fetchpriority="high" class="w-full h-auto">
+            </a>
+
+            <!-- ডাউনলোড ও বিস্তারিত বাটন -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 max-w-xl mx-auto">
+                <a href="phantyx-ai.html" class="bg-white/10 hover:bg-white/20 border border-cyan-400/50 text-cyan-300 font-black py-3.5 px-5 rounded-2xl text-xs sm:text-sm flex items-center justify-center gap-2 transition">
+                    <i class="fa-solid fa-circle-info text-base"></i>
+                    <span>অ্যাপের বিস্তারিত ও স্ক্রিনশট দেখুন</span>
+                </a>
+                <a href="phantyx-ai.apk" download="PHANTYX-AI.apk" class="app-dl-btn text-white font-black py-3.5 px-5 rounded-2xl text-xs sm:text-sm flex items-center justify-center gap-2">
+                    <i class="fa-brands fa-android text-lg text-emerald-300"></i>
+                    <span>সরাসরি অ্যাপ ডাউনলোড করুন (FREE)</span>
+                </a>
+            </div>
+        </section>
 
         <!-- ১. ভিডিও সেকশন -->
         <div class="mb-8 w-full max-w-2xl mx-auto">
@@ -409,13 +451,7 @@
             </div>
 
             <div class="relative w-full rounded-2xl overflow-hidden border border-slate-200 shadow-lg bg-slate-100 aspect-video">
-                <iframe
-                    class="w-full h-full"
-                    src="https://www.youtube.com/embed/E5Ow-YAPpms?rel=0&playsinline=1"
-                    title="Product Info"
-                    frameborder="0"
-                    allowfullscreen>
-                </iframe>
+                <iframe class="w-full h-full" src="https://www.youtube.com/embed/E5Ow-YAPpms?rel=0&playsinline=1" title="Product Info" frameborder="0" allowfullscreen></iframe>
             </div>
         </div>
 
@@ -454,9 +490,7 @@
             <div class="p-0.5 rounded-2xl bg-gradient-to-r from-pink-500 via-purple-500 to-cyan-500 shadow-md">
                 <div class="bg-white py-3 px-4 rounded-[14px] flex items-center justify-center gap-2">
                     <i class="fa-solid fa-fire text-amber-500 text-lg animate-bounce"></i>
-                    <span class="text-sm sm:text-lg font-black tracking-wide text-slate-900">
-                        চলছে আকর্ষণীয় অফার ৭০% ডিসকাউন্ট
-                    </span>
+                    <span class="text-sm sm:text-lg font-black tracking-wide text-slate-900">चलছে আকর্ষণীয় অফার ৭০% ডিসকাউন্ট</span>
                     <i class="fa-solid fa-tag text-emerald-600 text-lg"></i>
                 </div>
             </div>
@@ -469,7 +503,7 @@
             <div class="product-card p-4 sm:p-5 flex flex-col justify-between">
                 <div>
                     <div class="relative overflow-hidden rounded-xl mb-3 bg-slate-50 border border-slate-100 p-2 flex items-center justify-center min-h-[190px]">
-                        <img src="images/product1.webp" alt="মেগা বান্ডিল" loading="eager" fetchpriority="high" decoding="sync" class="card-poster-img shadow-sm">
+                        <img src="images/product1.webp" alt="মেগা বান্ডিল" loading="lazy" decoding="async" class="card-poster-img shadow-sm">
                         <span class="absolute top-2 right-2 bg-rose-600 text-white text-[10px] font-black px-2.5 py-0.5 rounded-full uppercase shadow">🔥 মেগা অফার</span>
                     </div>
 
@@ -622,13 +656,10 @@
     <!-- CUSTOMER REVIEWS SECTION -->
     <section class="w-full max-w-5xl mx-auto px-4 py-12 border-t border-slate-200">
         <div class="text-center mb-6">
-            <h2 class="text-2xl sm:text-3xl font-black text-slate-900 tracking-wider uppercase">
-                Customer Reviews
-            </h2>
+            <h2 class="text-2xl sm:text-3xl font-black text-slate-900 tracking-wider uppercase">Customer Reviews</h2>
             <p class="text-slate-500 text-xs sm:text-sm mt-1">আমাদের গ্রাহকদের বাস্তব অভিজ্ঞতা ও মতামত</p>
         </div>
 
-        <!-- স্পষ্ট রিভিউ ফর্ম -->
         <div class="max-w-lg mx-auto bg-white border border-slate-300 p-5 rounded-2xl mb-8 shadow-md">
             <h3 class="text-sm font-extrabold text-slate-800 mb-3 text-center flex items-center justify-center gap-2">
                 <i class="fa-solid fa-pen-to-square text-cyan-600"></i>
@@ -637,44 +668,28 @@
 
             <form id="userReviewForm" onsubmit="handleReviewSubmit(event)" class="space-y-3">
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-                    <input
-                        type="text"
-                        id="revName"
-                        required
-                        placeholder="আপনার নাম"
-                        class="w-full clear-input rounded-xl px-3 py-2 text-xs font-semibold">
+                    <input type="text" id="revName" required placeholder="আপনার নাম" class="w-full clear-input rounded-xl px-3 py-2 text-xs font-semibold">
 
-                    <select
-                        id="revRating"
-                        class="w-full clear-input rounded-xl px-3 py-2 text-xs font-bold text-amber-600">
+                    <select id="revRating" class="w-full clear-input rounded-xl px-3 py-2 text-xs font-bold text-amber-600">
                         <option value="5">⭐⭐⭐⭐⭐ (৫ স্টার)</option>
                         <option value="4.5">⭐⭐⭐⭐½ (৪.৫ স্টার)</option>
                         <option value="4">⭐⭐⭐⭐ (৪ স্টার)</option>
-                        <option value="3.5">⭐⭐⭐½ (৩.5 স্টার)</option>
+                        <option value="3.5">⭐⭐⭐½ (৩.৫ স্টার)</option>
                         <option value="3">⭐⭐⭐ (৩ স্টার)</option>
                         <option value="2">⭐⭐ (২ স্টার)</option>
                         <option value="1">⭐ (১ স্টার)</option>
                     </select>
                 </div>
 
-                <textarea
-                    id="revComment"
-                    rows="2"
-                    required
-                    placeholder="বান্ডিলটি আপনার কেমন লেগেছে লিখুন..."
-                    class="w-full clear-input rounded-xl px-3 py-2 text-xs font-medium">
-                </textarea>
+                <textarea id="revComment" rows="2" required placeholder="বান্ডিলটি আপনার কেমন লেগেছে লিখুন..." class="w-full clear-input rounded-xl px-3 py-2 text-xs font-medium"></textarea>
 
-                <button
-                    type="submit"
-                    class="w-full bg-gradient-to-r from-cyan-600 via-indigo-600 to-purple-600 text-white font-black py-2.5 rounded-xl text-xs shadow-md transition flex items-center justify-center gap-2">
+                <button type="submit" class="w-full bg-gradient-to-r from-cyan-600 via-indigo-600 to-purple-600 text-white font-black py-2.5 rounded-xl text-xs shadow-md transition flex items-center justify-center gap-2">
                     <i class="fa-solid fa-paper-plane"></i>
                     রিভিউ সাবমিট করুন
                 </button>
             </form>
         </div>
 
-        <!-- রেটিং ওভারভিউ -->
         <div class="text-center mb-8">
             <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-50 border border-amber-300 text-amber-800 text-xs font-bold mb-2 shadow-sm">
                 <i class="fa-solid fa-certificate text-amber-500"></i>
@@ -687,49 +702,31 @@
                 <i class="fa-solid fa-star pro-star"></i>
                 <i class="fa-solid fa-star pro-star"></i>
                 <i class="fa-solid fa-star-half-stroke pro-star"></i>
-
-                <span class="text-slate-900 font-black ml-1 text-base">
-                    ৪.৯ / ৫.০
-                </span>
-
-                <span class="text-slate-500 ml-1 text-xs">
-                    (৫০০+ সফল অর্ডার)
-                </span>
+                <span class="text-slate-900 font-black ml-1 text-base">৪.৯ / ৫.০</span>
+                <span class="text-slate-500 ml-1 text-xs">(৫০০+ সফল অর্ডার)</span>
             </div>
         </div>
 
-        <div id="reviewsContainer" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-        </div>
+        <div id="reviewsContainer" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
 
         <div class="text-center mt-6">
-            <button
-                id="loadMoreRevBtn"
-                onclick="loadMoreReviews()"
-                class="bg-white hover:bg-slate-50 text-slate-700 border border-slate-300 font-bold px-5 py-2 rounded-full text-xs shadow-sm transition">
-                আরো রিভিউ দেখুন
-                <i class="fa-solid fa-angles-down ml-1"></i>
+            <button id="loadMoreRevBtn" onclick="loadMoreReviews()" class="bg-white hover:bg-slate-50 text-slate-700 border border-slate-300 font-bold px-5 py-2 rounded-full text-xs shadow-sm transition">
+                আরো রিভিউ দেখুন <i class="fa-solid fa-angles-down ml-1"></i>
             </button>
         </div>
     </section>
 
-    <!-- ফুটার -->
     <footer class="bg-white border-t border-slate-200 py-6 text-center text-slate-500 text-xs">
-        <p>
-            &copy; 2026 TECHNOGRAPHY BD. All rights reserved.
-        </p>
+        <p>&copy; 2026 TECHNOGRAPHY BD. All rights reserved.</p>
     </footer>
 
-    <!-- স্ক্রিপ্টস -->
     <script>
-    // সরাসরি মেসেঞ্জার অ্যাপ ওপেন করার ফাংশন
     function openMessengerApp() {
         const username = "Technographybdd";
         const appUri = `fb-messenger://user-thread/${username}`;
         const webUrl = `https://m.me/${username}`;
-        
         const now = new Date().getTime();
         window.location.href = appUri;
-        
         setTimeout(() => {
             if (new Date().getTime() - now < 1500) {
                 window.open(webUrl, '_blank');
@@ -778,11 +775,7 @@
 
     function initializeContinuousCountdown() {
         const STORAGE_KEY = 'technography_deal_end_time';
-        const TOTAL_DURATION =
-            (1 * 24 * 60 * 60 * 1000) +
-            (23 * 60 * 60 * 1000) +
-            (57 * 60 * 1000);
-
+        const TOTAL_DURATION = (1 * 24 * 60 * 60 * 1000) + (23 * 60 * 60 * 1000) + (57 * 60 * 1000);
         const MIN_THRESHOLD = 5 * 60 * 1000;
         let targetTime = localStorage.getItem(STORAGE_KEY);
         const now = new Date().getTime();
@@ -833,32 +826,25 @@
         { name: "সাদিয়া রহমান", rating: 5, text: "কালেকশনটা অনেক ভালো লেগেছে।", color: "#e11d48", initial: "স", time: "২ দিন আগে" },
         { name: "Rakib Hasan", rating: 5, text: "Really useful collection. I found many good content ideas here.", color: "#2563eb", initial: "R", time: "৩ দিন আগে" },
         { name: "তানভীর", rating: 4.5, text: "Ajke Ami bundle ta nilam. Collection dekhe onek valo lagse.", color: "#059669", initial: "ত", time: "৩ দিন আগে" },
-        { name: "নুসরাত জাহান", rating: 5, text: "আমি মূলত ফেসবুক রিলস নিয়ে কাজ করি। এখানে অনেক ধরনের কনটেন্ট পেয়েছি, তাই নতুন ভিডিওর আইডিয়া খুঁজতে এখন অনেক কম সময় লাগছে।", color: "#d97706", initial: "ন", time: "৪ দিন আগে" },
-        { name: "Arif Hossain", rating: 5, text: "Excellent collection with lots of useful content. I especially liked the variety of reels, shorts and learning materials. It is a helpful resource for content creators.", color: "#7c3aed", initial: "A", time: "৫ দিন আগে" },
-        { name: "মেহজাবিন", rating: 4.5, text: "Ami mainly YouTube Shorts niye kaj kori. Ei bundle er editing course ar reels collection amar jonno helpful hoise.", color: "#db2777", initial: "ম", time: "৫ দিন আগে" },
+        { name: "নুসরাত জাহান", rating: 5, text: "আমি মূলত ফেসবুক রিলস নিয়ে কাজ করি। এখানে অনেক ধরনের কনটেন্ট পেয়েছি।", color: "#d97706", initial: "ন", time: "৪ দিন আগে" },
+        { name: "Arif Hossain", rating: 5, text: "Excellent collection with lots of useful content.", color: "#7c3aed", initial: "A", time: "৫ দিন আগে" },
+        { name: "মেহজাবিন", rating: 4.5, text: "Ami mainly YouTube Shorts niye kaj kori. Ei bundle ta helpful hoise.", color: "#db2777", initial: "ম", time: "৫ দিন আগে" },
         { name: "সাকিবুল ইসলাম", rating: 5, text: "এক কথায় অসাধারণ!", color: "#0891b2", initial: "স", time: "৬ দিন আগে" },
-        { name: "Farzana Rahman", rating: 5, text: "Very good collection. There are many different categories, and I really liked the overall variety.", color: "#ea580c", initial: "F", time: "১ সপ্তাহ আগে" },
-        { name: "ইমরান কবির", rating: 4.5, text: "Bhai collection ta onek boro. Gaming, sports, motivation—onek category ache. Amar page er jonno definitely useful.", color: "#4f46e5", initial: "ই", time: "১ সপ্তাহ আগে" },
-        { name: "জান্নাতুল ফেরদৌস", rating: 5, text: "কনটেন্ট তৈরি করতে গিয়ে প্রতিদিন নতুন ভিডিওর আইডিয়া খুঁজে পাওয়া কঠিন হয়ে যেত। এই কালেকশনে বিভিন্ন ধরনের কনটেন্ট একসাথে থাকায় কাজ অনেক সহজ হয়েছে।", color: "#16a34a", initial: "জ", time: "১ সপ্তাহ আগে" },
-        { name: "Naim Ahmed", rating: 5, text: "I’m happy with the collection. There are many useful videos and content ideas in different categories.", color: "#0284c7", initial: "N", time: "১ সপ্তাহ আগে" },
-        { name: "তাসনিমা আক্তার", rating: 4.5, text: "Ajke Ami bundle ta check korlam. Collection dekhe valo lagse. Onk kichu ase!", color: "#c026d3", initial: "ত", time: "১ সপ্তাহ আগে" }
+        { name: "Farzana Rahman", rating: 5, text: "Very good collection. There are many different categories.", color: "#ea580c", initial: "F", time: "১ সপ্তাহ আগে" }
     ];
 
-    let displayedCount = 9;
+    let displayedCount = 6;
 
     function getStarIcons(rating) {
         let stars = '';
         const fullStars = Math.floor(rating);
         const hasHalf = rating % 1 !== 0;
-
         for (let i = 0; i < fullStars; i++) {
             stars += '<i class="fa-solid fa-star pro-star mr-0.5"></i>';
         }
-
         if (hasHalf) {
             stars += '<i class="fa-solid fa-star-half-stroke pro-star mr-0.5"></i>';
         }
-
         return stars;
     }
 
@@ -890,16 +876,13 @@
                             </div>
                         </div>
                     </div>
-
                     <div style="margin-bottom:6px; font-size:13px;">
                         ${getStarIcons(rev.rating)}
                     </div>
-
                     <p style="font-size:12px; color:#334155; line-height:1.5; margin:0;">
                         "${rev.text}"
                     </p>
                 </div>
-
                 <div style="margin-top:10px; padding-top:8px; border-top:1px solid #e2e8f0; display:flex; justify-content:space-between; font-size:11px; color:#64748b;">
                     <span style="color:#059669; font-weight:700;">
                         <i class="fa-solid fa-bag-shopping"></i> ভেরিফাইড ক্রয়
@@ -927,7 +910,6 @@
 
     function handleReviewSubmit(e) {
         e.preventDefault();
-
         const hasPurchased = localStorage.getItem('technography_order_success');
         if (!hasPurchased) {
             alert("⚠️ দুঃখিত! শুধুমাত্র ভেরিফাইড ক্রেতারা রিভিউ প্রদান করতে পারেন।\n\nরিভিউ প্রদান করতে প্রথমে যেকোনো একটি প্রোডাক্ট অর্ডার করুন। ধন্যবাদ!");
@@ -958,7 +940,7 @@
 
         document.getElementById('userReviewForm').reset();
         alert('অভিনন্দন! আপনার ভেরিফাইড রিভিউ সফলভাবে প্রকাশিত হয়েছে।');
-        displayedCount = 9;
+        displayedCount = 6;
         renderReviews();
     }
 
@@ -967,6 +949,5 @@
         renderReviews();
     });
     </script>
-
 </body>
 </html>
